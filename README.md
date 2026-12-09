@@ -1,12 +1,15 @@
-<img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/banner2.webp" width="100%" alt="Servus, ich bin Kecks. Minecraft Mods, Tools und Server. Hintergrund: Screenshots aus der Mod Atmos Weather"/>
+<img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/banner3.webp" width="100%" alt="Servus, ich bin Kecks. Minecraft Mods, Tools und Server. Daneben eine Pixel Animation mit Gewitter, Tornado und Schnee"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1300&color=F59E0B&width=460&height=34&lines=Deutsche+Kartoffel;baut+Minecraft+Mods;baut+Tools+f%C3%BCr+Windows;betreibt+einen+eigenen+Server" alt="Deutsche Kartoffel, baut Minecraft Mods, baut Tools für Windows, betreibt einen eigenen Server"/>
+<img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/tipp.webp" alt="Deutsche Kartoffel, baut Minecraft Mods, baut Tools für Windows, betreibt einen eigenen Server"/>
 
 Ich baue Minecraft Mods und Tools und habe nebenbei meinen eigenen Server, The Cookie SMP. Meine Sachen sind kostenlos und laufen lokal bei dir.
 
 [![Discord Server Kecks Support](https://img.shields.io/badge/Discord-Kecks_Support-161b22?style=flat-square&logo=discord&logoColor=F59E0B)](https://discord.gg/bPB3p9ranD)
 
-## Atmos: Weather
+<h2><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h/atmos_dark.webp">
+  <img alt="Atmos: Weather" src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h/atmos_light.webp">
+</picture></h2>
 
 In Minecraft regnet es entweder oder nicht. Bei Atmos ziehen Wetterfronten über die Karte. Dazu gibt es Tornados, Hagel, Blizzards, Hurrikane, Jahreszeiten, Sirenen, Radar und Schutzbunker. Fabric, Minecraft 1.21.11, muss auf Server und Client installiert sein.
 
@@ -14,7 +17,10 @@ In Minecraft regnet es entweder oder nicht. Bei Atmos ziehen Wetterfronten über
 
 [Atmos Quellcode und Downloads auf GitHub](https://github.com/KecksKruemmel/atmos)
 
-## KecksVoice
+<h2><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h/kecksvoice_dark.webp">
+  <img alt="KecksVoice" src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h/kecksvoice_light.webp">
+</picture></h2>
 
 Taste halten, reden, der Text wird eingefügt. Die Spracherkennung läuft komplett offline mit faster whisper, ohne Konto und ohne Cloud.
 
@@ -25,13 +31,19 @@ Taste halten, reden, der Text wird eingefügt. Die Spracherkennung läuft komple
 
 [KecksVoice Installer herunterladen](https://github.com/KecksKruemmel/kecks-voice/releases/latest) · [KecksVoice Quellcode auf GitHub](https://github.com/KecksKruemmel/kecks-voice)
 
-## ScreenRedactor
+<h2><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h/screenredactor_dark.webp">
+  <img alt="ScreenRedactor" src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h/screenredactor_light.webp">
+</picture></h2>
 
 Du streamst und willst nicht, dass dein Passwort live im Bild steht? Das Tool schwärzt Passwörter, API Keys und persönliche Daten in Echtzeit. Die Texterkennung läuft lokal, die Ausgabe geht über eine virtuelle Kamera an OBS, Discord, Teams und Zoom.
 
 [ScreenRedactor Quellcode auf GitHub](https://github.com/KecksKruemmel/ScreenRedactor)
 
-## Kecks Pixel
+<h2><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h/kecks_pixel_dark.webp">
+  <img alt="Kecks Pixel" src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h/kecks_pixel_light.webp">
+</picture></h2>
 
 Eine kostenlose Pixelschrift mit leicht abgerundeten Pixeln, gedacht für Games, Thumbnails, Minecraft Edits und Retro Designs. Die Lizenz ist die SIL Open Font License, also darfst du sie auch kommerziell nutzen.
 
@@ -39,7 +51,10 @@ Eine kostenlose Pixelschrift mit leicht abgerundeten Pixeln, gedacht für Games,
 
 [Kecks Pixel herunterladen](https://github.com/KecksKruemmel/kecks-pixel/releases/latest) · [Online Vorschau von Kecks Pixel](https://keckskruemmel.github.io/kecks-pixel/)
 
-## LED Studio
+<h2><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h/led_studio_dark.webp">
+  <img alt="LED Studio" src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h/led_studio_light.webp">
+</picture></h2>
 
 Ein Webserver für ein Bluetooth LED Display, das als Türschild dient. Er läuft auf einem Raspberry Pi oder einem anderen Linux Rechner mit Bluetooth und wird über den Browser, per HTTP oder aus Home Assistant gesteuert. Es gibt Laufschrift, Effekte, GIFs, Zeitpläne und ein Plugin für das Stream Deck.
 
@@ -47,13 +62,19 @@ Ein Webserver für ein Bluetooth LED Display, das als Türschild dient. Er läuf
 
 [LED Studio Quellcode auf GitHub](https://github.com/KecksKruemmel/led-studio)
 
-## Der Rest
+<h2><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h/der_rest_dark.webp">
+  <img alt="Der Rest" src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h/der_rest_light.webp">
+</picture></h2>
 
 **Kecks Client** ist ein Minecraft Launcher für Windows. Er richtet Java selbst ein und zeigt live, ob der Server online ist. Der Quellcode ist privat. Windows meldet die Datei eventuell als unbekannt, weil sie kein Zertifikat hat. [Kecks Client herunterladen](https://github.com/KecksKruemmel/Download-Kecks-Client/releases/latest/download/KecksClient.exe)
 
 **The Cookie SMP** ist mein Survival Server unter `cookie-smp.minecraft.party`. [Cookie SMP Repository auf GitHub](https://github.com/KecksKruemmel/The-Cookie-SMP)
 
-## Aktivität
+<h2><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h/aktivitaet_dark.webp">
+  <img alt="Aktivität" src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h/aktivitaet_light.webp">
+</picture></h2>
 
 Die Schlange frisst meine Commits.
 
@@ -63,8 +84,11 @@ Die Schlange frisst meine Commits.
   <img alt="Animierte Schlange, die die Contribution Grafik von KecksKruemmel auffrisst" src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/output/github-snake.svg" />
 </picture>
 
-## Bugs, Fragen, Wünsche
+<h2><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h/support_dark.webp">
+  <img alt="Bugs, Fragen, Wünsche" src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h/support_light.webp">
+</picture></h2>
 
 Komm auf den [Discord Server Kecks Support](https://discord.gg/bPB3p9ranD). Für jede App gibt es dort einen eigenen Bereich für Support, Infos und Updates.
 
-<a href="https://discord.gg/bPB3p9ranD"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/footer2.webp" width="100%" alt="Fragen? Komm auf den Discord Server Kecks Support, discord.gg/bPB3p9ranD"/></a>
+<a href="https://discord.gg/bPB3p9ranD"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/footer3.webp" width="100%" alt="Fragen? Komm auf den Discord Server Kecks Support, discord.gg/bPB3p9ranD"/></a>
