@@ -1,4 +1,4 @@
-# Moin, ich bin Kecks
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F59E0B&height=170&section=header&text=Servus%2C%20ich%20bin%20Kecks&fontSize=44&fontColor=0d1117&fontAlignY=38&animation=fadeIn" width="100%" alt="Servus, ich bin Kecks"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1300&color=F59E0B&width=460&height=34&lines=Deutsche+Kartoffel;baut+Minecraft+Mods;baut+Tools+f%C3%BCr+Windows;betreibt+einen+eigenen+Server" alt="Deutsche Kartoffel, baut Minecraft Mods, baut Tools für Windows, betreibt einen eigenen Server"/>
 
@@ -10,9 +10,7 @@ Ich baue Minecraft Mods und Tools und habe nebenbei meinen eigenen Server, The C
 
 In Minecraft regnet es entweder oder nicht. Bei Atmos ziehen Wetterfronten über die Karte. Dazu gibt es Tornados, Hagel, Blizzards, Hurrikane, Jahreszeiten, Sirenen, Radar und Schutzbunker. Fabric, Minecraft 1.21.11, muss auf Server und Client installiert sein.
 
-<img src="https://raw.githubusercontent.com/KecksKruemmel/atmos/main/docs/images/tornado.png" width="100%" alt="Screenshot: Ein Tornado zieht über eine Ebene"/>
-
-<img src="https://raw.githubusercontent.com/KecksKruemmel/atmos/main/docs/images/autumn.png" width="49%" alt="Screenshot: Herbst mit Atmos"/> <img src="https://raw.githubusercontent.com/KecksKruemmel/atmos/main/docs/images/winter.png" width="49%" alt="Screenshot: Winter mit Atmos"/>
+<img src="https://raw.githubusercontent.com/KecksKruemmel/atmos/main/docs/images/tornado.png" width="32%" alt="Screenshot: Ein Tornado zieht über eine Ebene"/> <img src="https://raw.githubusercontent.com/KecksKruemmel/atmos/main/docs/images/autumn.png" width="32%" alt="Screenshot: Herbst mit Atmos"/> <img src="https://raw.githubusercontent.com/KecksKruemmel/atmos/main/docs/images/winter.png" width="32%" alt="Screenshot: Winter mit Atmos"/>
 
 [Atmos Quellcode und Downloads auf GitHub](https://github.com/KecksKruemmel/atmos)
 
@@ -20,7 +18,7 @@ In Minecraft regnet es entweder oder nicht. Bei Atmos ziehen Wetterfronten über
 
 Taste halten, reden, der Text wird eingefügt. Die Spracherkennung läuft komplett offline mit faster whisper, ohne Konto und ohne Cloud.
 
-<img src="https://raw.githubusercontent.com/KecksKruemmel/kecks-voice/main/docs/demo.gif" width="70%" alt="KecksVoice in Aktion: Taste halten, sprechen, Text wird eingefügt"/>
+<img src="https://raw.githubusercontent.com/KecksKruemmel/kecks-voice/main/docs/demo.gif" height="280" alt="KecksVoice in Aktion: Taste halten, sprechen, Text wird eingefügt"/>
 
 ![Neueste Version von KecksVoice](https://img.shields.io/github/v/release/KecksKruemmel/kecks-voice?style=flat-square&label=Version&labelColor=161b22&color=F59E0B)
 ![Downloads von KecksVoice](https://img.shields.io/github/downloads/KecksKruemmel/kecks-voice/total?style=flat-square&label=Downloads&labelColor=161b22&color=F59E0B)
@@ -37,7 +35,7 @@ Du streamst und willst nicht, dass dein Passwort live im Bild steht? Das Tool sc
 
 Eine kostenlose Pixelschrift mit leicht abgerundeten Pixeln, gedacht für Games, Thumbnails, Minecraft Edits und Retro Designs. Die Lizenz ist die SIL Open Font License, also darfst du sie auch kommerziell nutzen.
 
-<img src="https://raw.githubusercontent.com/KecksKruemmel/kecks-pixel/main/out/specimen.png" width="100%" alt="Schriftmuster der Pixelschrift Kecks Pixel mit Buchstaben, Ziffern und Sonderzeichen"/>
+<img src="https://raw.githubusercontent.com/KecksKruemmel/kecks-pixel/main/out/specimen.png" width="70%" alt="Schriftmuster der Pixelschrift Kecks Pixel mit Buchstaben, Ziffern und Sonderzeichen"/>
 
 [Kecks Pixel herunterladen](https://github.com/KecksKruemmel/kecks-pixel/releases/latest) · [Online Vorschau von Kecks Pixel](https://keckskruemmel.github.io/kecks-pixel/)
 
@@ -45,7 +43,7 @@ Eine kostenlose Pixelschrift mit leicht abgerundeten Pixeln, gedacht für Games,
 
 Ein Webserver für ein Bluetooth LED Display, das als Türschild dient. Er läuft auf einem Raspberry Pi oder einem anderen Linux Rechner mit Bluetooth und wird über den Browser, per HTTP oder aus Home Assistant gesteuert. Es gibt Laufschrift, Effekte, GIFs, Zeitpläne und ein Plugin für das Stream Deck.
 
-<img src="https://raw.githubusercontent.com/KecksKruemmel/led-studio/main/docs/steuerung.png" width="80%" alt="Screenshot der Steuerung von LED Studio im Browser"/>
+<img src="https://raw.githubusercontent.com/KecksKruemmel/led-studio/main/docs/steuerung.png" width="55%" alt="Screenshot der Steuerung von LED Studio im Browser"/>
 
 [LED Studio Quellcode auf GitHub](https://github.com/KecksKruemmel/led-studio)
 
@@ -68,3 +66,5 @@ Die Schlange frisst meine Commits.
 ## Bugs, Fragen, Wünsche
 
 Komm auf den [Discord Server Kecks Support](https://discord.gg/bPB3p9ranD). Für jede App gibt es dort einen eigenen Bereich für Support, Infos und Updates.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F59E0B&height=90&section=footer" width="100%" alt=""/>
