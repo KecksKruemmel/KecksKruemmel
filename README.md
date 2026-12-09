@@ -2,10 +2,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1300&color=F59E0B&width=460&height=34&lines=Deutsche+Kartoffel;baut+Minecraft+Mods;baut+Tools+f%C3%BCr+Windows;betreibt+einen+eigenen+Server" alt="Deutsche Kartoffel, baut Minecraft Mods, baut Tools für Windows, betreibt einen eigenen Server"/>
 
-Ich baue Minecraft Mods und Windows Tools und habe nebenbei meinen eigenen Server, The Cookie SMP. Meine Tools sind kostenlos und laufen lokal bei dir am PC.
+Ich baue Minecraft Mods und Tools und habe nebenbei meinen eigenen Server, The Cookie SMP. Meine Sachen sind kostenlos und laufen lokal bei dir.
 
 [![Discord Server Kecks Support](https://img.shields.io/badge/Discord-Kecks_Support-161b22?style=flat-square&logo=discord&logoColor=F59E0B)](https://discord.gg/bPB3p9ranD)
-[![Atmos auf Modrinth](https://img.shields.io/badge/Modrinth-Atmos-161b22?style=flat-square&logo=modrinth&logoColor=F59E0B)](https://modrinth.com/mod/atmos-weather)
 
 ## Atmos: Weather
 
@@ -15,7 +14,7 @@ In Minecraft regnet es entweder oder nicht. Bei Atmos ziehen Wetterfronten über
 
 <img src="https://raw.githubusercontent.com/KecksKruemmel/atmos/main/docs/images/autumn.png" width="49%" alt="Screenshot: Herbst mit Atmos"/> <img src="https://raw.githubusercontent.com/KecksKruemmel/atmos/main/docs/images/winter.png" width="49%" alt="Screenshot: Winter mit Atmos"/>
 
-[Atmos auf Modrinth](https://modrinth.com/mod/atmos-weather) · [Atmos Quellcode auf GitHub](https://github.com/KecksKruemmel/atmos)
+[Atmos Quellcode und Downloads auf GitHub](https://github.com/KecksKruemmel/atmos)
 
 ## KecksVoice
 
@@ -34,9 +33,25 @@ Du streamst und willst nicht, dass dein Passwort live im Bild steht? Das Tool sc
 
 [ScreenRedactor Quellcode auf GitHub](https://github.com/KecksKruemmel/ScreenRedactor)
 
+## Kecks Pixel
+
+Eine kostenlose Pixelschrift mit leicht abgerundeten Pixeln, gedacht für Games, Thumbnails, Minecraft Edits und Retro Designs. Die Lizenz ist die SIL Open Font License, also darfst du sie auch kommerziell nutzen.
+
+<img src="https://raw.githubusercontent.com/KecksKruemmel/kecks-pixel/main/out/specimen.png" width="100%" alt="Schriftmuster der Pixelschrift Kecks Pixel mit Buchstaben, Ziffern und Sonderzeichen"/>
+
+[Kecks Pixel herunterladen](https://github.com/KecksKruemmel/kecks-pixel/releases/latest) · [Online Vorschau von Kecks Pixel](https://keckskruemmel.github.io/kecks-pixel/)
+
+## LED Studio
+
+Ein Webserver für ein Bluetooth LED Display, das als Türschild dient. Er läuft auf einem Raspberry Pi oder einem anderen Linux Rechner mit Bluetooth und wird über den Browser, per HTTP oder aus Home Assistant gesteuert. Es gibt Laufschrift, Effekte, GIFs, Zeitpläne und ein Plugin für das Stream Deck.
+
+<img src="https://raw.githubusercontent.com/KecksKruemmel/led-studio/main/docs/steuerung.png" width="80%" alt="Screenshot der Steuerung von LED Studio im Browser"/>
+
+[LED Studio Quellcode auf GitHub](https://github.com/KecksKruemmel/led-studio)
+
 ## Der Rest
 
-**Kecks Client** ist ein Minecraft Launcher für Windows. Er richtet Java selbst ein und zeigt live, ob der Server online ist. [Kecks Client auf GitHub](https://github.com/KecksKruemmel/Download-Kecks-Client)
+**Kecks Client** ist ein Minecraft Launcher für Windows. Er richtet Java selbst ein und zeigt live, ob der Server online ist. Der Quellcode ist privat. Windows meldet die Datei eventuell als unbekannt, weil sie kein Zertifikat hat. [Kecks Client herunterladen](https://github.com/KecksKruemmel/Download-Kecks-Client/releases/latest/download/KecksClient.exe)
 
 **The Cookie SMP** ist mein Survival Server unter `cookie-smp.minecraft.party`. [Cookie SMP Repository auf GitHub](https://github.com/KecksKruemmel/The-Cookie-SMP)
 
