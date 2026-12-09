@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F59E0B&height=170&section=header&text=Servus%2C%20ich%20bin%20Kecks&fontSize=44&fontColor=0d1117&fontAlignY=38&animation=fadeIn" width="100%" alt="Servus, ich bin Kecks"/>
+<img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/banner.webp" width="100%" alt="Servus, ich bin Kecks. Minecraft Mods, Tools und Server. Hintergrund: Screenshots aus der Mod Atmos Weather"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1300&color=F59E0B&width=460&height=34&lines=Deutsche+Kartoffel;baut+Minecraft+Mods;baut+Tools+f%C3%BCr+Windows;betreibt+einen+eigenen+Server" alt="Deutsche Kartoffel, baut Minecraft Mods, baut Tools für Windows, betreibt einen eigenen Server"/>
 
@@ -67,4 +67,4 @@ Die Schlange frisst meine Commits.
 
 Komm auf den [Discord Server Kecks Support](https://discord.gg/bPB3p9ranD). Für jede App gibt es dort einen eigenen Bereich für Support, Infos und Updates.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F59E0B&height=90&section=footer" width="100%" alt=""/>
+<a href="https://discord.gg/bPB3p9ranD"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/footer.webp" width="100%" alt="Fragen? Komm auf den Discord Server Kecks Support, discord.gg/bPB3p9ranD"/></a>
