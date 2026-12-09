@@ -1,75 +1,55 @@
-<div align="center">
+# Moin, ich bin Kecks
 
-<img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/header.svg" width="100%" alt="Kecks Krümmel, Minecraft Mods, Windows Tools, Server"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1300&color=F59E0B&width=460&height=34&lines=Deutsche+Kartoffel;baut+Minecraft+Mods;baut+Tools+f%C3%BCr+Windows;betreibt+einen+eigenen+Server" alt="Deutsche Kartoffel, baut Minecraft Mods, baut Tools für Windows, betreibt einen eigenen Server"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1300&color=F59E0B&center=true&vCenter=true&width=420&height=40&lines=Atmos%3A+Weather;KecksVoice;ScreenRedactor;The+Cookie+SMP" alt="Projekte"/>
+Ich baue Minecraft Mods und Windows Tools und habe nebenbei meinen eigenen Server, The Cookie SMP. Meine Tools sind kostenlos und laufen lokal bei dir am PC.
 
-[![Discord](https://img.shields.io/badge/Discord-Kecks_Support-161b22?style=flat-square&logo=discord&logoColor=F59E0B)](https://discord.gg/bPB3p9ranD)
-[![Modrinth](https://img.shields.io/badge/Modrinth-Atmos-161b22?style=flat-square&logo=modrinth&logoColor=F59E0B)](https://modrinth.com/mod/atmos-weather)
+[![Discord Server Kecks Support](https://img.shields.io/badge/Discord-Kecks_Support-161b22?style=flat-square&logo=discord&logoColor=F59E0B)](https://discord.gg/bPB3p9ranD)
+[![Atmos auf Modrinth](https://img.shields.io/badge/Modrinth-Atmos-161b22?style=flat-square&logo=modrinth&logoColor=F59E0B)](https://modrinth.com/mod/atmos-weather)
 
-</div>
+## Atmos: Weather
 
-Ich bin Kecks. Ich schreibe Minecraft Mods in Java und Windows Tools in Python und betreibe den Survival Server The Cookie SMP. Meine Tools laufen lokal auf deinem PC und kosten nichts.
+In Minecraft regnet es entweder oder nicht. Bei Atmos ziehen Wetterfronten über die Karte. Dazu gibt es Tornados, Hagel, Blizzards, Hurrikane, Jahreszeiten, Sirenen, Radar und Schutzbunker. Fabric, Minecraft 1.21.11, muss auf Server und Client installiert sein.
 
-## Was ich baue
+<img src="https://raw.githubusercontent.com/KecksKruemmel/atmos/main/docs/images/tornado.png" width="100%" alt="Screenshot: Ein Tornado zieht über eine Ebene"/>
 
-<a href="https://github.com/KecksKruemmel/atmos"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/card-atmos.svg" width="100%" alt="Atmos"/></a>
+<img src="https://raw.githubusercontent.com/KecksKruemmel/atmos/main/docs/images/autumn.png" width="49%" alt="Screenshot: Herbst mit Atmos"/> <img src="https://raw.githubusercontent.com/KecksKruemmel/atmos/main/docs/images/winter.png" width="49%" alt="Screenshot: Winter mit Atmos"/>
 
-Ersetzt das An und Aus Wetter in Minecraft durch Fronten, die über die Karte ziehen. Dazu kommen Tornados, Hagel, Blizzards, Hurrikane und Jahreszeiten, außerdem Sirenen, Radar und Schutzbunker. Die Mod läuft mit Fabric auf 1.21.11 und muss auf Server und Client installiert sein.
+[Atmos auf Modrinth](https://modrinth.com/mod/atmos-weather) · [Atmos Quellcode auf GitHub](https://github.com/KecksKruemmel/atmos)
 
-![Sterne](https://img.shields.io/github/stars/KecksKruemmel/atmos?style=flat-square&label=Sterne&labelColor=161b22&color=F59E0B)
+## KecksVoice
 
-[Modrinth](https://modrinth.com/mod/atmos-weather) · [Quellcode](https://github.com/KecksKruemmel/atmos)
+Taste halten, reden, der Text wird eingefügt. Die Spracherkennung läuft komplett offline mit faster whisper, ohne Konto und ohne Cloud.
 
-<br/>
+<img src="https://raw.githubusercontent.com/KecksKruemmel/kecks-voice/main/docs/demo.gif" width="70%" alt="KecksVoice in Aktion: Taste halten, sprechen, Text wird eingefügt"/>
 
-<a href="https://github.com/KecksKruemmel/ScreenRedactor"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/card-screenredactor.svg" width="100%" alt="ScreenRedactor"/></a>
+![Neueste Version von KecksVoice](https://img.shields.io/github/v/release/KecksKruemmel/kecks-voice?style=flat-square&label=Version&labelColor=161b22&color=F59E0B)
+![Downloads von KecksVoice](https://img.shields.io/github/downloads/KecksKruemmel/kecks-voice/total?style=flat-square&label=Downloads&labelColor=161b22&color=F59E0B)
 
-Schwärzt Passwörter, API Keys und persönliche Daten auf deinem Bildschirm in Echtzeit, bevor sie im Stream landen. Die Texterkennung läuft lokal, die Ausgabe geht über eine virtuelle Kamera an OBS, Discord, Teams und Zoom.
+[KecksVoice Installer herunterladen](https://github.com/KecksKruemmel/kecks-voice/releases/latest) · [KecksVoice Quellcode auf GitHub](https://github.com/KecksKruemmel/kecks-voice)
 
-![Windows](https://img.shields.io/badge/Windows-10_%7C_11-161b22?style=flat-square&logo=windows&logoColor=F59E0B)
+## ScreenRedactor
 
-[Quellcode](https://github.com/KecksKruemmel/ScreenRedactor)
+Du streamst und willst nicht, dass dein Passwort live im Bild steht? Das Tool schwärzt Passwörter, API Keys und persönliche Daten in Echtzeit. Die Texterkennung läuft lokal, die Ausgabe geht über eine virtuelle Kamera an OBS, Discord, Teams und Zoom.
 
-<br/>
+[ScreenRedactor Quellcode auf GitHub](https://github.com/KecksKruemmel/ScreenRedactor)
 
-<a href="https://github.com/KecksKruemmel/kecks-voice"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/card-kecksvoice.svg" width="100%" alt="KecksVoice"/></a>
+## Der Rest
 
-Diktieren per Push to Talk unter Windows. Die Spracherkennung läuft offline mit faster whisper auf der CPU, ohne Konto und ohne Cloud.
+**Kecks Client** ist ein Minecraft Launcher für Windows. Er richtet Java selbst ein und zeigt live, ob der Server online ist. [Kecks Client auf GitHub](https://github.com/KecksKruemmel/Download-Kecks-Client)
 
-![Version](https://img.shields.io/github/v/release/KecksKruemmel/kecks-voice?style=flat-square&label=Version&labelColor=161b22&color=F59E0B)
-![Downloads](https://img.shields.io/github/downloads/KecksKruemmel/kecks-voice/total?style=flat-square&label=Downloads&labelColor=161b22&color=F59E0B)
-
-[Installer](https://github.com/KecksKruemmel/kecks-voice/releases/latest) · [Quellcode](https://github.com/KecksKruemmel/kecks-voice)
-
-<br/>
-
-**Kecks Client** ist ein Minecraft Launcher für Windows. Er richtet Java automatisch ein und zeigt den Serverstatus live an. [Quellcode](https://github.com/KecksKruemmel/Download-Kecks-Client)
-
-**The Cookie SMP** ist mein Survival Server unter `cookie-smp.minecraft.party`. [Repository](https://github.com/KecksKruemmel/The-Cookie-SMP)
+**The Cookie SMP** ist mein Survival Server unter `cookie-smp.minecraft.party`. [Cookie SMP Repository auf GitHub](https://github.com/KecksKruemmel/The-Cookie-SMP)
 
 ## Aktivität
 
-<div align="center">
+Die Schlange frisst meine Commits.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/output/github-snake.svg" />
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/output/github-snake.svg" />
+  <img alt="Animierte Schlange, die die Contribution Grafik von KecksKruemmel auffrisst" src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/output/github-snake.svg" />
 </picture>
 
-</div>
+## Bugs, Fragen, Wünsche
 
-## Support
-
-Fragen oder Fehler zu einer meiner Apps? Auf dem Discord gibt es pro App einen eigenen Bereich für Support, Infos und Updates.
-
-<div align="center">
-
-[![Discord beitreten](https://img.shields.io/badge/Discord_beitreten-Kecks_Support-161b22?style=for-the-badge&logo=discord&logoColor=F59E0B)](https://discord.gg/bPB3p9ranD)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:78350F,50:F59E0B,100:FBBF24&height=100&section=footer" width="100%" alt=""/>
-
-</div>
+Komm auf den [Discord Server Kecks Support](https://discord.gg/bPB3p9ranD). Für jede App gibt es dort einen eigenen Bereich für Support, Infos und Updates.
