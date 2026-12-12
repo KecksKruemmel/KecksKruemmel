@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/banner6.webp" width="100%" alt="Servus, ich bin Kecks. Darunter wechseln: baut Minecraft Mods, baut Tools für Windows, betreibt einen eigenen Server, Deutsche Kartoffel. Dazu funkelnde Sterne und schwebende Pixel Kekse"/>
 
-Ich baue Minecraft Mods und Tools und habe nebenbei meinen eigenen Server, The Cookie SMP. Meine Sachen sind kostenlos und laufen lokal bei dir.
+Ich baue Minecraft Mods und Tools und habe nebenbei meinen eigenen Server, das Kecks Network. Meine Sachen sind kostenlos und laufen lokal bei dir.
 
 [![Discord Server Kecks Support](https://img.shields.io/badge/Discord-Kecks_Support-161b22?style=flat-square&logo=discord&logoColor=F59E0B)](https://discord.gg/bPB3p9ranD)
 
@@ -49,7 +49,7 @@ Ein Webserver für ein Bluetooth LED Display, das als Türschild dient. Er läuf
 
 **Kecks Client** ist ein Minecraft Launcher für Windows. Er richtet Java selbst ein und zeigt live, ob der Server online ist. Der Quellcode ist privat. Windows meldet die Datei eventuell als unbekannt, weil sie kein Zertifikat hat. [Kecks Client herunterladen](https://github.com/KecksKruemmel/Download-Kecks-Client/releases/latest/download/KecksClient.exe)
 
-**The Cookie SMP** ist mein Survival Server unter `cookie-smp.minecraft.party`. [Cookie SMP Repository auf GitHub](https://github.com/KecksKruemmel/The-Cookie-SMP)
+**Kecks Network** ist mein Minecraft Server unter `kecks-network.mctun.net`, mit Survival, Cookie SMP, BedWars und Minispielen. [Kecks Network Repository auf GitHub](https://github.com/KecksKruemmel/The-Cookie-SMP)
 
 <h2><img alt="Aktivität" src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h3/aktivitaet.png" width="135" height="47"/></h2>
 
