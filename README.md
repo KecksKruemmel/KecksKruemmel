@@ -61,6 +61,15 @@ Die Schlange frisst meine Commits.
   <img alt="Animierte Schlange, die die Contribution Grafik von KecksKruemmel auffrisst" src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/output/github-snake.svg" />
 </picture>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=KecksKruemmel&show_icons=true&locale=de&hide_border=true&bg_color=161b22&title_color=F59E0B&icon_color=F59E0B&ring_color=F59E0B&text_color=c9d1d9" height="160" alt="GitHub Stats von KecksKruemmel"/>
+  <img src="https://streak-stats.demolab.com?user=KecksKruemmel&locale=de&hide_border=true&background=161B22&ring=F59E0B&fire=F59E0B&currStreakLabel=F59E0B&currStreakNum=C9D1D9&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E" height="160" alt="GitHub Streak von KecksKruemmel"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=KecksKruemmel&label=Profil+Aufrufe&color=F59E0B&style=flat-square" alt="Profil Aufrufe"/>
+</p>
+
 <h2><img alt="Bugs, Fragen, Wünsche" src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h3/support.png" width="310" height="47"/></h2>
 
 Komm auf den [Discord Server Kecks Support](https://discord.gg/bPB3p9ranD). Für jede App gibt es dort einen eigenen Bereich für Support, Infos und Updates.
