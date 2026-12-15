@@ -83,7 +83,7 @@ Außerdem: **[Kecks Client](https://github.com/KecksKruemmel/Download-Kecks-Clie
 
 <br/>
 
-<a href="https://discord.gg/bPB3p9ranD"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/footer6.png" width="100%" alt="Fragen? Komm auf den Discord Server Kecks Support, discord.gg/bPB3p9ranD"/></a>
+<a href="https://discord.gg/bPB3p9ranD"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/footer7.webp" width="100%" alt="Fragen? Komm auf den Discord Server Kecks Support, discord.gg/bPB3p9ranD"/></a>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=KecksKruemmel&label=Aufrufe&color=161b22&style=flat-square" alt="Profil Aufrufe"/>
