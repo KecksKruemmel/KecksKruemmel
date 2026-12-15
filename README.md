@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/banner6.webp" width="100%" alt="Servus, ich bin Kecks. Darunter wechseln: baut Minecraft Mods, baut Tools für Windows, betreibt einen eigenen Server, Deutsche Kartoffel. Dazu funkelnde Sterne und schwebende Pixel Kekse"/>
+<img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/banner7.webp" width="100%" alt="Servus, ich bin Kecks. Darunter wechseln: baut Minecraft Mods, baut Tools für Windows, betreibt einen eigenen Server, Deutsche Kartoffel. Pixel Nachtlandschaft mit Keksmond, Haus und einem Tornado aus Atmos"/>
 
 <p align="center">
   Ich baue Minecraft Mods und Tools und betreibe nebenbei meinen eigenen Server.<br/>
