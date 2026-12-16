@@ -36,8 +36,8 @@
 
 <p align="center">
   <a href="https://github.com/KecksKruemmel/kecksplorer"><picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards3/kecksplorer-mobile.webp" />
-    <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards3/kecksplorer.webp" width="100%" alt="Kecksplorer: Datei Explorer aus Rust. Findet jede Datei auf deinem PC, während du noch tippst."/>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards3/kexplorer-mobile.webp" />
+    <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards3/kexplorer.webp" width="100%" alt="Kexplorer: Datei Explorer aus Rust. Findet jede Datei auf deinem PC, während du noch tippst."/>
   </picture></a>
 </p>
 
@@ -50,7 +50,7 @@
 
 <p align="center">
   Direkt laden:
-  <a href="https://github.com/KecksKruemmel/kecksplorer/releases/latest">Kecksplorer</a> ·
+  <a href="https://github.com/KecksKruemmel/kecksplorer/releases/latest">Kexplorer</a> ·
   <a href="https://github.com/KecksKruemmel/kecks-voice/releases/latest">KecksVoice</a> ·
   <a href="https://github.com/KecksKruemmel/ScreenRedactor/archive/refs/heads/main.zip">ScreenRedactor</a> ·
   <a href="https://github.com/KecksKruemmel/kecks-pixel/releases/latest">Kecks Pixel</a> ·
