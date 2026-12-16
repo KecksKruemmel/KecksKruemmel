@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://discord.gg/bPB3p9ranD"><img src="https://img.shields.io/badge/Discord-Kecks_Support-161b22?style=flat-square&logo=discord&logoColor=F59E0B" alt="Discord Server Kecks Support"/></a>
   <a href="https://github.com/KecksKruemmel/The-Cookie-SMP"><img src="https://img.shields.io/badge/Server-kecks--network.mctun.net-161b22?style=flat-square" alt="Minecraft Server Kecks Network: kecks-network.mctun.net"/></a>
-  <a href="https://github.com/KecksKruemmel/The-Cookie-SMP"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.mcstatus.io%2Fv2%2Fstatus%2Fjava%2Fkecks-network.mctun.net&query=%24.players.online&label=online&suffix=%20Spieler&color=22c55e&style=flat-square&cacheSeconds=300" alt="Spieler gerade online auf Kecks Network"/></a>
+  <a href="https://github.com/KecksKruemmel/The-Cookie-SMP"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/status/status.svg" alt="Serverstatus von Kecks Network"/></a>
 </p>
 
 <br/>
@@ -35,6 +35,13 @@
 <h2><img alt="Projekte" src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h3/projekte.png" height="47"/></h2>
 
 <p align="center">
+  <a href="https://github.com/KecksKruemmel/kecksplorer"><picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards3/kecksplorer-mobile.webp" />
+    <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards3/kecksplorer.webp" width="100%" alt="Kecksplorer: Datei Explorer aus Rust. Findet jede Datei auf deinem PC, während du noch tippst."/>
+  </picture></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/KecksKruemmel/kecks-voice"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards2/kecksvoice.png" width="410" alt="KecksVoice: Taste halten, reden, Text steht da. Läuft komplett offline."/></a>
   <a href="https://github.com/KecksKruemmel/ScreenRedactor"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards2/screenredactor.png" width="410" alt="ScreenRedactor: Schwärzt Passwörter und API Keys live, bevor dein Stream sie sieht."/></a>
   <a href="https://github.com/KecksKruemmel/kecks-pixel"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards2/kecks_pixel.png" width="410" alt="Kecks Pixel: Meine eigene Pixelschrift. Frei nutzbar, auch kommerziell."/></a>
@@ -43,6 +50,7 @@
 
 <p align="center">
   Direkt laden:
+  <a href="https://github.com/KecksKruemmel/kecksplorer/releases/latest">Kecksplorer</a> ·
   <a href="https://github.com/KecksKruemmel/kecks-voice/releases/latest">KecksVoice</a> ·
   <a href="https://github.com/KecksKruemmel/ScreenRedactor/archive/refs/heads/main.zip">ScreenRedactor</a> ·
   <a href="https://github.com/KecksKruemmel/kecks-pixel/releases/latest">Kecks Pixel</a> ·
@@ -50,6 +58,14 @@
 </p>
 
 Außerdem: **[Kecks Client](https://github.com/KecksKruemmel/Download-Kecks-Client/releases/latest/download/KecksClient.exe)**, mein Minecraft Launcher für Windows (Closed Source, ohne Zertifikat, Windows warnt eventuell), und **[Kecks Network](https://github.com/KecksKruemmel/The-Cookie-SMP)** mit Survival, Cookie SMP, BedWars und Minispielen.
+
+<br/>
+
+<h2><img alt="In Arbeit" src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/h3/in_arbeit.png" height="47"/></h2>
+
+<p align="center">
+  <a href="https://github.com/KecksKruemmel/spectra"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards3/spectra.webp" width="410" alt="Spectra: Lichtoptik für Minecraft. Sonnenlicht mit Prismen spalten, mit Spiegeln lenken."/></a>
+</p>
 
 <br/>
 
