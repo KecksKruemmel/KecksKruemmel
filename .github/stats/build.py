@@ -85,7 +85,7 @@ def svg(stats, cols):
             out.append(f'<g class="d{n}">')
             for s in range(steps + 1):
                 cx, by = x0 + dw * (j + .5), top + s * lh + size * .95
-                out.append(f'<text x="{cx:.1f}" y="{by:.1f}" font-size="{size:.1f}" fill="url(#ch)" stroke="#fff1cf" stroke-width="1">{s%10}</text>')
+                out.append(f'<text x="{cx:.1f}" y="{by:.1f}" font-size="{size:.1f}" fill="url(#ch)">{s%10}</text>')
             out.append("</g>")
             n += 1
         out.append("</g>")
