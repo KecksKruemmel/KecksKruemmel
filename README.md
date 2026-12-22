@@ -37,6 +37,7 @@
 <p>
   <a href="https://github.com/KecksKruemmel/atmos/releases/latest"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_atmos_de.webp" height="46" alt="Atmos laden"/></a>
   <a href="https://modrinth.com/mod/atmos-weather"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_modrinth.webp" height="46" alt="Atmos auf Modrinth"/></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/atmos-weather"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_curseforge.webp" height="46" alt="Atmos auf CurseForge"/></a>
   <a href="https://github.com/KecksKruemmel/atmos"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_code.webp" height="46" alt="Quellcode von Atmos"/></a>
 </p>
 
