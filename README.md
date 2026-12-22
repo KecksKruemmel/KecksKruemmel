@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/hero-still.webp"/>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/hero-mobile.webp"/>
-  <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/hero.webp" width="100%" alt="Der Name Kecks aus riesigen Keksblöcken in einer Blockwelt. Ein Sturm mit Tornado und Blitzen zieht darüber, danach kommt die Kekssonne wieder heraus"/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v5/hero-still.webp"/>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v5/hero-mobile.webp"/>
+  <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v5/hero.webp" width="100%" alt="Der Schriftzug kecks aus flüssigem, goldenem Chrom vor einem dunklen Lichtband"/>
 </picture>
 
 <p align="center">
@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/bPB3p9ranD"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/b_discord.png" height="46" alt="Zum Discord Server Kecks Support"/></a>
-  <a href="https://github.com/KecksKruemmel/The-Cookie-SMP"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/b_server.png" height="46" alt="Zum Minecraft Server Kecks Network"/></a>
+  <a href="https://discord.gg/bPB3p9ranD"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v5/b_discord.png" height="46" alt="Zum Discord Server Kecks Support"/></a>
+  <a href="https://github.com/KecksKruemmel/The-Cookie-SMP"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v5/b_server.png" height="46" alt="Zum Minecraft Server Kecks Network"/></a>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 <br/>
 
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/h_atmos-light.png"/><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/h_atmos-dark.png" height="42" alt="Atmos: Weather"/></picture></h2>
+## Atmos: Weather
 
 **Mein Hauptprojekt.** In Minecraft regnet es entweder oder es regnet nicht. Das fand ich langweilig, also ziehen bei Atmos echte Wetterfronten über die Karte.
 
@@ -35,16 +35,16 @@
 * Wetterradar, Sirenen aus echten Aufnahmen und Schutzbunker
 
 <p>
-  <a href="https://github.com/KecksKruemmel/atmos/releases/latest"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/b_atmos.png" height="46" alt="Atmos laden"/></a>
-  <a href="https://modrinth.com/mod/atmos-weather"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/b_modrinth.png" height="46" alt="Atmos auf Modrinth"/></a>
-  <a href="https://github.com/KecksKruemmel/atmos"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/b_code.png" height="46" alt="Quellcode von Atmos"/></a>
+  <a href="https://github.com/KecksKruemmel/atmos/releases/latest"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v5/b_atmos.png" height="46" alt="Atmos laden"/></a>
+  <a href="https://modrinth.com/mod/atmos-weather"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v5/b_modrinth.png" height="46" alt="Atmos auf Modrinth"/></a>
+  <a href="https://github.com/KecksKruemmel/atmos"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v5/b_code.png" height="46" alt="Quellcode von Atmos"/></a>
 </p>
 
 Für Fabric 1.21.11.
 
 <br/>
 
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/h_projekte-light.png"/><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/h_projekte-dark.png" height="42" alt="Projekte"/></picture></h2>
+## Projekte
 
 <p align="center">
   <a href="https://github.com/KecksKruemmel/kecks-client"><picture>
@@ -80,7 +80,7 @@ Für Fabric 1.21.11.
 
 <br/>
 
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/h_in_arbeit-light.png"/><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/h_in_arbeit-dark.png" height="42" alt="In Arbeit"/></picture></h2>
+## In Arbeit
 
 <p align="center">
   <a href="https://github.com/KecksKruemmel/spectra"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards3/spectra.webp" width="410" alt="Spectra: Lichtoptik für Minecraft. Sonnenlicht mit Prismen spalten, mit Spiegeln lenken."/></a>
@@ -89,7 +89,7 @@ Für Fabric 1.21.11.
 
 <br/>
 
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/h_stats-light.png"/><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/h_stats-dark.png" height="42" alt="Stats"/></picture></h2>
+## Stats
 
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/stats/stats-mobile.svg" />
@@ -107,8 +107,8 @@ Für Fabric 1.21.11.
 <br/>
 
 <a href="https://discord.gg/bPB3p9ranD"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/footer-still.webp"/>
-  <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/footer.webp" width="100%" alt="Dieselbe Blockwelt bei Nacht, das Wort Discord leuchtet neben einem Haus. Fragen? Komm auf den Discord Server Kecks Support, discord.gg/bPB3p9ranD"/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v5/footer-still.webp"/>
+  <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v5/footer.webp" width="100%" alt="Der Schriftzug discord aus flüssigem, goldenem Chrom. Führt zum Discord Server Kecks Support"/>
 </picture></a>
 
 <p align="center">
