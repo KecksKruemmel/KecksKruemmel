@@ -57,7 +57,7 @@
   <a href="https://github.com/KecksKruemmel/led-studio/releases/latest">LED Studio</a>
 </p>
 
-Außerdem: **[Kecks Client](https://github.com/KecksKruemmel/kecks-client/releases/latest/download/KecksClient-Setup.exe)**, mein Minecraft Launcher für Windows (Closed Source, ohne Zertifikat, Windows warnt eventuell), und **[Kecks Network](https://github.com/KecksKruemmel/The-Cookie-SMP)** mit Survival, Cookie SMP, BedWars und Minispielen.
+Außerdem: **[Kecks Client](https://github.com/KecksKruemmel/kecks-client/releases/latest/download/KecksClient-Setup.exe)**, mein Minecraft Launcher für Windows ([Open Source](https://github.com/KecksKruemmel/kecks-client), ohne Zertifikat, Windows warnt eventuell), und **[Kecks Network](https://github.com/KecksKruemmel/The-Cookie-SMP)** mit Survival, Cookie SMP, BedWars und Minispielen.
 
 <br/>
 
