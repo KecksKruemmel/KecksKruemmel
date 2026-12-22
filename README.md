@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/bPB3p9ranD"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v5/b_discord.png" height="46" alt="Zum Discord Server Kecks Support"/></a>
-  <a href="https://github.com/KecksKruemmel/The-Cookie-SMP"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v5/b_server.png" height="46" alt="Zum Minecraft Server Kecks Network"/></a>
+  <a href="https://discord.gg/bPB3p9ranD"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_discord_gold.webp" height="46" alt="Zum Discord Server Kecks Support"/></a>
+  <a href="https://github.com/KecksKruemmel/The-Cookie-SMP"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_server.webp" height="46" alt="Zum Minecraft Server Kecks Network"/></a>
 </p>
 
 <p align="center">
@@ -21,13 +21,13 @@
 
 <br/>
 
-## Atmos: Weather
+<h2><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/h_atmos.png" height="38" alt="Atmos: Weather"/></h2>
 
 **Mein Hauptprojekt.** In Minecraft regnet es entweder oder es regnet nicht. Das fand ich langweilig, also ziehen bei Atmos echte Wetterfronten über die Karte.
 
 <a href="https://github.com/KecksKruemmel/atmos"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/atmos-still.webp"/>
-  <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/atmos.webp" width="100%" alt="Bilder aus dem Spiel im Wechsel: Tornado, Superzelle, Auge des Hurrikans, Starkregen, Winter und Herbst"/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/atmos-still.webp"/>
+  <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/atmos.webp" width="100%" alt="Bilder aus dem Spiel im Wechsel: Tornado, Superzelle, Auge des Hurrikans, Starkregen, Winter und Herbst"/>
 </picture></a>
 
 * Tornados von EF0 bis EF5, Hagel, Blizzards und Hurrikane
@@ -35,61 +35,61 @@
 * Wetterradar, Sirenen aus echten Aufnahmen und Schutzbunker
 
 <p>
-  <a href="https://github.com/KecksKruemmel/atmos/releases/latest"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v5/b_atmos.png" height="46" alt="Atmos laden"/></a>
-  <a href="https://modrinth.com/mod/atmos-weather"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v5/b_modrinth.png" height="46" alt="Atmos auf Modrinth"/></a>
-  <a href="https://github.com/KecksKruemmel/atmos"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v5/b_code.png" height="46" alt="Quellcode von Atmos"/></a>
+  <a href="https://github.com/KecksKruemmel/atmos/releases/latest"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_atmos_de.webp" height="46" alt="Atmos laden"/></a>
+  <a href="https://modrinth.com/mod/atmos-weather"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_modrinth.webp" height="46" alt="Atmos auf Modrinth"/></a>
+  <a href="https://github.com/KecksKruemmel/atmos"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_code.webp" height="46" alt="Quellcode von Atmos"/></a>
 </p>
 
 Für Fabric 1.21.11.
 
 <br/>
 
-## Projekte
+<h2><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/h_projekte.png" height="38" alt="Projekte"/></h2>
 
 <p align="center">
   <a href="https://github.com/KecksKruemmel/kecks-client"><picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/kecksclient-mobile.webp"/>
-    <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/kecksclient.webp" width="100%" alt="Kecks Client: Minecraft Launcher aus Rust mit 63 eigenen Mods für PvP, HUD und Leistung"/>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/client-mobile.webp"/>
+    <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/client.webp" width="100%" alt="Kecks Client: Minecraft Launcher aus Rust und eigener Mod mit 76 Modulen für PvP, HUD und Leistung"/>
   </picture></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/KecksKruemmel/kexsplorer"><picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards3/kexplorer-mobile.webp" />
-    <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards3/kexplorer.webp" width="100%" alt="Kexplorer: Datei Explorer aus Rust. Findet jede Datei auf deinem PC, während du noch tippst."/>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/kexplorer-mobile.webp" />
+    <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/kexplorer.webp" width="100%" alt="Kexplorer: Datei Explorer aus Rust. Findet jede Datei auf deinem PC, während du noch tippst."/>
   </picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/KecksKruemmel/kecks-voice"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards2/kecksvoice.png" width="410" alt="KecksVoice: Taste halten, reden, Text steht da. Läuft komplett offline."/></a>
-  <a href="https://github.com/KecksKruemmel/ScreenRedactor"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards2/screenredactor.png" width="410" alt="ScreenRedactor: Schwärzt Passwörter und API Keys live, bevor dein Stream sie sieht."/></a>
-  <a href="https://github.com/KecksKruemmel/kecks-pixel"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards2/kecks_pixel.png" width="410" alt="Kecks Pixel: Meine eigene Pixelschrift. Frei nutzbar, auch kommerziell."/></a>
-  <a href="https://github.com/KecksKruemmel/led-studio"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards2/led_studio.png" width="410" alt="LED Studio: Steuert ein Bluetooth LED Display im Browser oder aus Home Assistant."/></a>
+  <a href="https://github.com/KecksKruemmel/kecks-voice"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/voice.webp" width="410" alt="KecksVoice: Taste halten, reden, Text steht da. Läuft komplett offline."/></a>
+  <a href="https://github.com/KecksKruemmel/ScreenRedactor"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/redactor.webp" width="410" alt="ScreenRedactor: Schwärzt Passwörter und API Keys live, bevor dein Stream sie sieht."/></a>
+  <a href="https://github.com/KecksKruemmel/kecks-pixel"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/pixel.webp" width="410" alt="Kecks Pixel: Meine eigene Pixelschrift. Frei nutzbar, auch kommerziell."/></a>
+  <a href="https://github.com/KecksKruemmel/led-studio"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/led.webp" width="410" alt="LED Studio: Steuert ein Bluetooth LED Display im Browser oder aus Home Assistant."/></a>
 </p>
 
 <p align="center">
-  Direkt laden:
-  <a href="https://github.com/KecksKruemmel/kecks-client/releases/latest/download/KecksClient-Setup.exe">Kecks Client</a> ·
-  <a href="https://github.com/KecksKruemmel/kexsplorer/releases/latest">Kexplorer</a> ·
-  <a href="https://github.com/KecksKruemmel/kecks-voice/releases/latest">KecksVoice</a> ·
-  <a href="https://github.com/KecksKruemmel/ScreenRedactor/archive/refs/heads/main.zip">ScreenRedactor</a> ·
-  <a href="https://github.com/KecksKruemmel/kecks-pixel/releases/latest">Kecks Pixel</a> ·
-  <a href="https://github.com/KecksKruemmel/led-studio/releases/latest">LED Studio</a><br/>
+  <b>Direkt laden</b><br/>
+  <a href="https://github.com/KecksKruemmel/kecks-client/releases/latest/download/KecksClient-Setup.exe"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_l_client.webp" height="42" alt="Kecks Client laden"/></a>
+  <a href="https://github.com/KecksKruemmel/kexsplorer/releases/latest"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_l_kexplorer.webp" height="42" alt="Kexplorer laden"/></a>
+  <a href="https://github.com/KecksKruemmel/kecks-voice/releases/latest"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_l_voice.webp" height="42" alt="KecksVoice laden"/></a>
+  <a href="https://github.com/KecksKruemmel/ScreenRedactor/archive/refs/heads/main.zip"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_l_redactor.webp" height="42" alt="ScreenRedactor laden"/></a>
+  <a href="https://github.com/KecksKruemmel/kecks-pixel/releases/latest"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_l_pixel.webp" height="42" alt="Kecks Pixel laden"/></a>
+  <a href="https://github.com/KecksKruemmel/led-studio/releases/latest"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_l_led.webp" height="42" alt="LED Studio laden"/></a><br/>
   <sub>Der Kecks Client hat kein Zertifikat, Windows warnt eventuell.</sub>
 </p>
 
 <br/>
 
-## In Arbeit
+<h2><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/h_arbeit.png" height="38" alt="In Arbeit"/></h2>
 
 <p align="center">
-  <a href="https://github.com/KecksKruemmel/spectra"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/cards3/spectra.webp" width="410" alt="Spectra: Lichtoptik für Minecraft. Sonnenlicht mit Prismen spalten, mit Spiegeln lenken."/></a>
-  <a href="https://github.com/KecksKruemmel/daremod"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v4/daremod.webp" width="410" alt="Dare Mod: Zufällige Mutproben für den ganzen Server. Wer versagt, wird bestraft."/></a>
+  <a href="https://github.com/KecksKruemmel/spectra"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/spectra.webp" width="410" alt="Spectra: Lichtoptik für Minecraft. Sonnenlicht mit Prismen spalten, mit Spiegeln lenken."/></a>
+  <a href="https://github.com/KecksKruemmel/daremod"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/dare.webp" width="410" alt="Dare Mod: Zufällige Mutproben für den ganzen Server. Wer versagt, wird bestraft."/></a>
 </p>
 
 <br/>
 
-## Stats
+<h2><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/h_stats.png" height="38" alt="Stats"/></h2>
 
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/stats/stats-mobile.svg" />
