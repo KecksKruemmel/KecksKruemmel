@@ -49,8 +49,8 @@ Für Fabric 1.21.11.
 
 <p align="center">
   <a href="https://github.com/KecksKruemmel/kecks-client"><picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/client-mobile.webp"/>
-    <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/client.webp" width="100%" alt="Kecks Client: Minecraft Launcher aus Rust und eigener Mod mit 76 Modulen für PvP, HUD und Leistung"/>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v7/client-mobile.webp"/>
+    <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v7/client.webp" width="100%" alt="Kecks Client: Minecraft Launcher aus Rust und eigener Mod mit 84 Modulen für PvP, HUD und Leistung"/>
   </picture></a>
 </p>
 
@@ -58,6 +58,20 @@ Für Fabric 1.21.11.
   <a href="https://github.com/KecksKruemmel/kexsplorer"><picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/kexplorer-mobile.webp" />
     <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/kexplorer.webp" width="100%" alt="Kexplorer: Datei Explorer aus Rust. Findet jede Datei auf deinem PC, während du noch tippst."/>
+  </picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/KecksKruemmel/kecks-replay"><picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v7/replay-mobile.webp"/>
+    <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v7/replay.webp" width="100%" alt="Kecks Replay: Speichert die letzten Sekunden aus deinem Spiel. In CS2 clippt es deine Kills von selbst."/>
+  </picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/KecksKruemmel/lichtzentrum"><picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v7/licht-mobile.webp"/>
+    <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v7/licht.webp" width="100%" alt="Lichtzentrum: Steuert das Licht von PC und Tastatur. 48 Effekte, und im Spiel leuchtet alles mit."/>
   </picture></a>
 </p>
 
@@ -72,11 +86,24 @@ Für Fabric 1.21.11.
   <b>Direkt laden</b><br/>
   <a href="https://github.com/KecksKruemmel/kecks-client/releases/latest/download/KecksClient-Setup.exe"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_l_client.webp" height="42" alt="Kecks Client laden"/></a>
   <a href="https://github.com/KecksKruemmel/kexsplorer/releases/latest"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_l_kexplorer.webp" height="42" alt="Kexplorer laden"/></a>
+  <a href="https://github.com/KecksKruemmel/kecks-replay/releases/latest/download/Kecks-Replay-Setup.exe"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v7/btn_l_replay.webp" height="42" alt="Kecks Replay laden"/></a>
+  <a href="https://github.com/KecksKruemmel/lichtzentrum/releases/latest/download/Lichtzentrum.exe"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v7/btn_l_licht.webp" height="42" alt="Lichtzentrum laden"/></a>
   <a href="https://github.com/KecksKruemmel/kecks-voice/releases/latest"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_l_voice.webp" height="42" alt="KecksVoice laden"/></a>
   <a href="https://github.com/KecksKruemmel/ScreenRedactor/archive/refs/heads/main.zip"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_l_redactor.webp" height="42" alt="ScreenRedactor laden"/></a>
   <a href="https://github.com/KecksKruemmel/kecks-pixel/releases/latest"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_l_pixel.webp" height="42" alt="Kecks Pixel laden"/></a>
   <a href="https://github.com/KecksKruemmel/led-studio/releases/latest"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/btn_l_led.webp" height="42" alt="LED Studio laden"/></a><br/>
-  <sub>Der Kecks Client hat kein Zertifikat, Windows warnt eventuell.</sub>
+  <sub>Die Programme haben kein Zertifikat, Windows warnt eventuell.</sub>
+</p>
+
+<br/>
+
+<h2><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v7/h_spiele.png" height="38" alt="Spiele"/></h2>
+
+Meine Roblox Spiele. Kostenlos, am besten mit Freunden.
+
+<p align="center">
+  <a href="https://www.roblox.com/games/78572012886015"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v7/trust.webp" width="410" alt="Trust Me: Du siehst nur den Weg deines Freundes. Hilf ihm oder lüg ihn an."/></a>
+  <a href="https://www.roblox.com/games/96518880448203"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v7/cookie.webp" width="410" alt="Cookie Attack: Schubs alle Kekse in die Milch und bleib als Letzter auf der Scholle."/></a>
 </p>
 
 <br/>
@@ -86,6 +113,9 @@ Für Fabric 1.21.11.
 <p align="center">
   <a href="https://github.com/KecksKruemmel/spectra"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/spectra.webp" width="410" alt="Spectra: Lichtoptik für Minecraft. Sonnenlicht mit Prismen spalten, mit Spiegeln lenken."/></a>
   <a href="https://github.com/KecksKruemmel/daremod"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v6/dare.webp" width="410" alt="Dare Mod: Zufällige Mutproben für den ganzen Server. Wer versagt, wird bestraft."/></a>
+  <a href="https://youtu.be/vVjGCzsxnQQ"><img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v7/backrooms.webp" width="410" alt="Backrooms Delivery: Pakete ausliefern in den Backrooms. Horror zu mehreren, gebaut mit Lucas."/></a>
+  <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v7/start.webp" width="410" alt="Kecks Start: Alle Spiele aus Steam, Epic, Roblox und Minecraft an einem Ort."/>
+  <img src="https://raw.githubusercontent.com/KecksKruemmel/KecksKruemmel/main/assets/v7/cut.webp" width="410" alt="Kecks Cut: Schnittprogramm für Shorts und Gaming Edits, mit eigenem Musik-Macher."/>
 </p>
 
 <br/>
